@@ -11,6 +11,6 @@ jobs:
           submodules: recursive
 
       - name: Run prek
-        uses: j178/prek-action@v3.1.2
+        uses: j178/prek-action@v3.1.3
         with:
           extra-args: '--skip oxipng'
